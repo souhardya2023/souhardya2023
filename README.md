@@ -86,24 +86,16 @@ I enjoy building systems **from scratch**, understanding how things work under t
 
 ## 📂 What I’m Currently Working On
 
-* 🚀 Scaling ML-based systems
+* 🚀 Scaling ML-based systems, Diffusion models in NLP
 * ⚙️ Improving compiler design (optimization phase)
 * 🌐 Advanced networking protocols
-
----
-
-## 📊 GitHub Stats
-
-```text
-(You can later add GitHub stats badge here)
-```
 
 ---
 
 ## 📫 Connect With Me
 
 * GitHub: https://github.com/souhardya2023
-* LinkedIn: (add your link)
+* LinkedIn: www.linkedin.com/in/souhardya-dandapat-10a6502b6
 
 ---
 
